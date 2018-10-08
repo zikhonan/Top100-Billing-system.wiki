@@ -1,11 +1,13 @@
 The following diagram shows a typical architecture of a Billing System.
 
 Billing System Architecture
+https://github.com/zikhonan/Top100-Billing-system/blob/master/images/billing-system-architecture.jpg
 
 Billing architecture
 
 Use cases and Process Flow
 To simplify the process we will introduce a simple system usage scenario as shown in the following figure.
+
 
  Billing process flow
 
