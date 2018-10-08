@@ -9,7 +9,7 @@ Billing architecture
 Use cases and Process Flow
 To simplify the process we will introduce a simple system usage scenario as shown in the following figure.
 
-https://github.com/zikhonan/Top100-Billing-system/blob/master/images/usage%20scenario.gif
+![Billing process flow](https://github.com/zikhonan/Top100-Billing-system/blob/master/images/usage%20scenario.gif)
  Billing process flow
 
 The system user navigates through the company site and views company services, and he decides to order one of the available services. If he has no account, he signs up for a new account, else he signs in. Then the user asks to conduct an order with the selected service. The service may be prepaid where he has to pay to have credits to use the service, or it may be postpaid, where he has to pay if the service has installation or setup fees, and later on he will pay for his usage of each billing cycle
