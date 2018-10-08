@@ -1,9 +1,8 @@
 The following diagram shows a typical architecture of a Billing System.
 
 Billing System Architecture
-![Billing architecture](https://github.com/smamkele/TopTel/blob/master/image/Billing%20System%20architecture.png)
 
-https://github.com/zikhonan/Top100-Billing-system/blob/master/images/billing-system-architecture.jpg
+![Bulling Architecture](https://github.com/zikhonan/Top100-Billing-system/blob/master/images/billing-system-architecture.jpg)
 
 Billing architecture
 
